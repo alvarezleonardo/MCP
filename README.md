@@ -1,6 +1,6 @@
 # Curso de Model Context Protocol (MCP)
 
-Apuntes en español y proyectos de ejemplo para aprender el **Model Context Protocol (MCP)**: el estándar abierto que conecta modelos de lenguaje (LLMs) con herramientas, datos y servicios externos sin tener que escribir toda la integración a mano.
+Apuntes en español y práctica de dos cursos de Anthropic sobre el **Model Context Protocol (MCP)**, no un desarrollo propio: el estándar abierto que conecta modelos de lenguaje (LLMs) con herramientas, datos y servicios externos sin tener que escribir toda la integración a mano.
 
 > **MCP es independiente del modelo.** Es un estándar abierto: el mismo servidor MCP funciona con cualquier LLM y cualquier aplicación que implemente el protocolo. Los proyectos de ejemplo de este curso usan Claude (vía el SDK de Anthropic) como **una** implementación concreta, pero el cliente y el modelo son intercambiables. Ver [Independiente del modelo](#independiente-del-modelo-model-agnostic).
 
